@@ -1,87 +1,37 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Aswin+Mony+%F0%9F%91%8B;AI%2FML+%7C+Backend;Building+things%2C+Breaking+things%2C;Fixing+them!!!" alt="Typing SVG" />
-</h1>
+## Aswin M
 
-<p align="center">
-  <img src="./assets/godzilla-coding.gif" width="100%">
-</p>
+I build backend systems that stay correct under load, and retrieval/agentic AI systems that answer with evidence. Python, FastAPI and PostgreSQL are my main stack.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=asw-beep&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+B.Tech CSE at **IIIT Kottayam** (2027).
 
----
+### Pinned work
 
-### 🧠 About Me
+| Project | What it is | Proof |
+|---|---|---|
+| **[TicketLoop](https://github.com/asw-beep/TicketLoop)** | Fair-price ticket resale marketplace (FastAPI, PostgreSQL, RabbitMQ, Redis) | 1,000 concurrent buyers on one ticket → 1 hold, 0 double-sales · 195 req/s at 62 ms p95 · exactly-once payments through a 60 s broker outage |
+| **[Engram](https://github.com/asw-beep/Engram)** | RAG platform for engineering docs with a citation for every claim (Qdrant, OpenSearch) | Hybrid retrieval, Recall@10 0.973 · refused 12/12 unanswerable questions |
+| **[Shortlist](https://github.com/asw-beep/Shortlist)** | Personalised job feed, [live](https://shortlist.aswin23bcs12.workers.dev) (FastAPI, pgvector, React) | 127 job boards ingested every 6 h · ranked in one SQL query in 32–90 ms · $0/month to run |
 
-- 🎓 B.Tech CSE student @ **IIIT Kottayam** (2023–2027)
-- ⚙️ Currently building an **agentic AI cognitive simulation platform** for caregiver training as an **AI Engineering Intern**
-- 🧪 Previously interned in **Data Science**, working on medical imaging pipelines
-- 🏆 3rd Place @ **DUK Hackathon 2026** — built an eco-routing platform (multi-objective optimization + ML)
-- 🌱 Currently deep in **DSA (C++)**, **agentic AI systems**, and **backend engineering (FastAPI)**
-- 🥋 When not coding: gym and a growing obsession with 80s arena rock
-- ⚡ Fun fact: 90% of my productivity comes from greed and caffeine
+### Experience
 
----
+- **AI Engineering Intern, UST Innovation Labs** (May–Jul 2026): built a dementia-patient simulator for caregiver training and redesigned it as a deterministic one-LLM-call pipeline, cutting latency from 46 s to 2–3 s.
+- **Software Engineering / AI Intern, Adam-i Ventures, Japan** (Jul–Sep 2026): worked on QA automation and feature specs for a Tokyo Stock Exchange prediction platform.
 
-### 🛠️ Tech Stack
+### Recognition
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,fastapi,react,pytorch,docker,postgres,git,cpp,linux&theme=dark" />
-</p>
+- 3rd Prize, DUK Hackathon 2026: *EcoShield Kerala*, an AI eco-routing app built in 24 hours.
+- Organizer, Code Kalari Hackathon, IIIT Kottayam.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+### Stack
 
----
+| | |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,cpp,ts&theme=dark" height="40" alt="Python, C++, TypeScript" /> |
+| **Backend & Data** | <img src="https://skillicons.dev/icons?i=fastapi,postgres,redis,rabbitmq,graphql&theme=dark" height="40" alt="FastAPI, PostgreSQL, Redis, RabbitMQ, GraphQL" /> |
+| **AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" height="40" alt="PyTorch, scikit-learn" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs&theme=dark" height="40" alt="React, Next.js" /> |
+| **Infra & Ops** | <img src="https://skillicons.dev/icons?i=docker,linux,githubactions,grafana,prometheus,git&theme=dark" height="40" alt="Docker, Linux, GitHub Actions, Grafana, Prometheus, Git" /> |
 
+### Contact
 
-
----
-
-### 📊 GitHub Stats
-
-
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=asw-beep&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=asw-beep&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-### 🐍 Contribution Snake
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/asw-beep/asw-beep/output/github-snake-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/asw-beep/asw-beep/output/github-snake.svg" /><img alt="github-snake" src="https://raw.githubusercontent.com/asw-beep/asw-beep/output/github-snake.svg" /></picture></p>
-
----
-
-### 📫 Let's Connect
-
-<p align="center">
-  <a href="mailto:aswinmony42@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/aswin-mony-2022b8275">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="100%">
-</p>
-
-<!---
-asw-beep/asw-beep is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+[aswinmony42@gmail.com](mailto:aswinmony42@gmail.com) · [LinkedIn](https://linkedin.com/in/aswin-mony-2022b8275)
